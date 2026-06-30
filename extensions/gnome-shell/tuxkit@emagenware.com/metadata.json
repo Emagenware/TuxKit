@@ -1,0 +1,7 @@
+{
+  "uuid": "tuxkit@emagenware.com",
+  "name": "TuxKit Live Backgrounds",
+  "description": "GNOME Shell integration layer for TuxKit live and interactive wallpapers.",
+  "shell-version": ["45", "46", "47"],
+  "url": "https://github.com/Emagenware/TuxKit"
+}
